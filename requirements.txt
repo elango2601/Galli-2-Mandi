@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy
+pycryptodome
+requests
+jsonschema
